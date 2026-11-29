@@ -1,0 +1,25 @@
+(base) ➜ extensions git:(analysis) ✗ rg "beat_schedule\[" ext_celery.py
+knowledge_fs_background_{operation}
+knowledge_fs_lifecycle_worker
+knowledge_fs_staged_upload_cleanup
+knowledge_fs_upgrade_recovery
+knowledge_fs_upgrade_file_cleanup
+reconcile_application_traces
+collect_agent_sandbox_usage
+conversation_cleanup_sweeper
+clean_embedding_cache_task
+clean_unused_datasets_task
+create_tidb_serverless_task
+update_tidb_serverless_status_task
+clean_messages
+mail_clean_document_notify_task
+datasets-queue-monitor
+human_input_form_timeout
+check_upgradable_plugin_task
+clean_workflow_runlogs_precise
+clean_workflow_runs_task
+clean_oauth_access_tokens_task
+workflow_schedule_task
+trigger_provider_refresh
+batch_update_api_token_last_used
+community_telemetry_heartbeat
